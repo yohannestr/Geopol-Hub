@@ -1,0 +1,6 @@
+{
+  "name": "Geopolicyhub",
+  "description": "Tactical dashboard and geospatial intelligence translation tool for task policy and geopolitical analysts. Features offline synchronization, secure local messaging encryption, threat prediction center, and custom interactive map overlay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
